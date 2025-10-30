@@ -1,0 +1,28 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Local config
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/.idea/misc.xml
+.DS_Store
+
+# Android Studio
+captures/
+.externalNativeBuild
+.cxx/
+.idea/
+
+# Keystores / creds
+*.keystore
+*.jks
+
+# Others
+app/release/
